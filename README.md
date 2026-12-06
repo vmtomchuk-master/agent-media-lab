@@ -2,14 +2,11 @@
 
 Practical skills and workflows for creating **videos and images** with AI agents.
 
-Focused on tools that work well with agents: HyperFrames, local generation, structured prompts, and repeatable pipelines.
+Focused on tools that work well with agents: HyperFrames, structured prompts, and repeatable pipelines.
 
 ## Why this exists
 
-Most people either:
-- Use chat apps and get inconsistent results, or
-- Fight complex video tools
-
+Most people either get inconsistent results from chat apps or struggle with complex video tools.  
 This repo collects **repeatable agent workflows** for media that are useful for individuals and small teams.
 
 ## What's inside
@@ -17,10 +14,28 @@ This repo collects **repeatable agent workflows** for media that are useful for 
 | Folder | Content |
 |--------|---------|
 | `skills/` | Ready-to-use agent skills |
-| `prompts/` | Tested prompt patterns |
+| `prompts/` | Tested style and prompt patterns |
 | `workflows/` | End-to-end recipes |
 | `examples/` | Small working examples |
-| `docs/` | Guides and comparisons |
+| `docs/` | Guides and best practices |
+
+### Skills
+
+- [hyperframes-promo](skills/hyperframes-promo/) — short promo / explainer videos
+- [faceless-explainer](skills/faceless-explainer/) — faceless concept videos
+- [product-demo](skills/product-demo/) — product or feature demos
+- [before-after](skills/before-after/) — before/after comparisons
+- [diagram-explainer](skills/diagram-explainer/) — clean technical diagrams
+
+### Workflows
+
+- [short-explainer](workflows/short-explainer.md)
+- [image-series](workflows/image-series.md)
+
+### Prompts
+
+- [image-styles](prompts/image-styles.md)
+- [video-styles](prompts/video-styles.md)
 
 ## Quick start
 
@@ -28,16 +43,17 @@ This repo collects **repeatable agent workflows** for media that are useful for 
    ```bash
    npx skills add heygen-com/hyperframes
    ```
-2. Pick a skill from `skills/` and use it with your agent (Grok, Claude Code, Cursor, etc.).
+2. Pick a skill from `skills/` and use it with your agent.
 3. Or follow a workflow in `workflows/`.
 
 ## Current focus
 
-- Short explainer / promo videos
+- Short explainer and promo videos
 - Faceless content
-- Product launch style clips
-- Image generation with consistent style
-- Combining local + cloud tools
+- Product demos
+- Consistent image series
+- Technical diagrams
+- Before/after comparisons
 
 ## Related
 
